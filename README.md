@@ -45,8 +45,6 @@ I prefer learning by building things, breaking them, figuring out why they broke
 
 ## Connect
 
-## Connect
-
 * GitHub: https://github.com/DMS-2008
 * LinkedIn: https://www.linkedin.com/in/mohan-sandeep-2a07012b8/
 * Email: [dasumohansandeep@gmail.com](mailto:dasumohansandeep@gmail.com)
